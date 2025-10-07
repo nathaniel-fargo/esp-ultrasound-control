@@ -1,0 +1,6 @@
+Addresses:
+
+PCF8574RGTR (8-bit LED driver): 	0100000
+TPS65400RGZR (4 output buck): 		1101001
+PCA9536 (4 bit GPIO expander):		1000001
+MCP4017 (variable resistor):		0101111

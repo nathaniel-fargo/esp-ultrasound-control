@@ -1,0 +1,41 @@
+{
+    "build": {
+      "core": "esp32",
+      "extra_flags": [
+        "-DHELLO_PLATFORMIO"
+      ],
+      "f_cpu": "240000000L",
+      "f_flash": "80000000L",
+      "flash_mode": "qio",
+      "hwids": [
+        [
+          "0x303A",
+          "0x1001"
+        ]
+      ],
+      "mcu": "esp32s3",
+      "variant": "ultrasound-control-3"
+    },
+    "connectivity": [
+      "bluetooth",
+      "wifi"
+    ],
+    "frameworks": [
+      "arduino",
+      "espidf"
+    ],
+    "debug": {
+      "openocd_target": "esp32s3.cfg"
+    },
+    "platforms": ["espressif32"],
+    "name": "Ultrasound Control Custom Board",
+    "upload": {
+      "maximum_ram_size": 327680,
+      "maximum_size": 8388608,
+      "require_upload_port": true,
+      "flash_size": "16MB",
+      "speed": 460800
+    },
+    "url": "https://www.espressif.com/en/products/modules/esp32-s3-wroom-1",
+    "vendor": "Aloe Health"
+  }

@@ -1,0 +1,2 @@
+# Ultrasound Control uC Project
+This is the core project for the microcontroller implementation for v0.3. Source files are in the /src directory, and key files include project setup at /platformio.ini as well as specifications for this board at /boards/ultrasound-control-board.json.

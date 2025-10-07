@@ -1,0 +1,26 @@
+{
+  head: {
+  text: [
+    'tspan', {class:'h3'} , 'Power Down 3: I2C Partial Off']
+      },
+    signal: [
+        ['Inputs',
+            {name: 'Vbus', 		wave: '1..........',},
+         	{name: 'switch',	wave: '1..........'},
+        	 {name: 'I2C', 		wave: 'x9.x7.x....',		data:['power down hv', 'power down lv'], node:'...A..B'}
+        ],
+        ['Outputs',
+         	{name: 'Vin', 	wave: '1..........'},
+         	{name: '3v3', 	wave: '1..........'},
+         	{name: '1v0', 	wave: '1.........d', 	node: '..........K'},
+         	{name: '1v2', 	wave: '1........d.', 	node: '.........J'},
+         	{name: '1v8', 	wave: '1.......d..', 	node: '........I'},
+         	{name: '2v5', 	wave: '1......d...', 	node: '.......G'},
+         	{name: '1v35', 	wave: '1.......d..', 	node: '........H'},
+         	{name: '± 5v0', wave: '1..........'},
+         	{name: '± HV', 	wave: '1...d......', 	node: '....M'}
+        ]
+	],
+         edge: ['A~->M','B~->G','G~>I','G~>H','I~->J','J~->K'],
+      config: {hscale:'4',skin:'narrow'}
+}

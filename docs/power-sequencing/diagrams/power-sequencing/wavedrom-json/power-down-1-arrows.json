@@ -1,0 +1,32 @@
+{
+  head: {
+  text: [
+    'tspan', {class:'h3'} , 'Power Down 1: Unplugged']
+      },
+    signal: [
+        ['Inputs',
+            {name: 'Vbus', 		wave: '1d............', 		node: '.A'},
+         	{name: 'switch',	wave: '1.zzzzzzzzd...', 	node: '...B'},
+        ],
+        ['Signals',
+         {name: 'connected',		wave: '1.d...........', 	node: '..C'},
+            {name: 'enable lv',		wave: '1..d..........', 	node: '...G'},
+            {name: 'enable hv',		wave: '1..d..........', 	node: '...H'},
+        ],
+        ['Outputs',
+         	{name: 'Vin', 	wave: '1.zzzzzzzd....', 	node: '..D..EF..V.'},
+         	{name: '3v3', 	wave: '1..zzzzzzzd...', 	node: '...P......W'},
+         	{name: '1v0', 	wave: '1..zzzzd......', 	node: '...J...U'},
+         	{name: '1v2', 	wave: '1..zzzd.......', 	node: '...K..T'},
+         	{name: '1v8', 	wave: '1..zzd........', 	node: '...L.S'},
+         	{name: '2v5', 	wave: '1..zd.........', 	node: '...MI'},
+         	{name: '1v35', 	wave: '1..zzd........', 	node: '...N.R'},
+         	{name: '± 5v0', wave: '1...zzzzzzzd..', 	node: '....O......X'},
+         	{name: '± HV', 	wave: '1..zd.........', 		node: '...ZQ'}
+        ]
+	],
+    edge: ['A-~>B', 'A~->C', 'A~->D', 'E-F Capacitors Discharging', 
+         'C~->G', 'C~->H', 'G-~>I','D~->P','D~->J','D~->K','D~->L','D~->M',
+         'D~->N','P~->O','H~>Q','I-~>R','I~->S','S~->T','T~->U', 'V-~>W','W->X','D~->Z'],
+    config: {hscale:'2'}
+}

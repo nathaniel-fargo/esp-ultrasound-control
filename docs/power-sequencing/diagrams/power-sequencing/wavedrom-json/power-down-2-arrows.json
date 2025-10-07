@@ -1,0 +1,31 @@
+{
+  head: {
+  text: [
+    'tspan', {class:'h3'} , 'Power Down 2: Switched Off']
+      },
+    signal: [
+        ['Inputs',
+            {name: 'Vbus', 		wave: '1.........',},
+         	{name: 'switch',	wave: '10........', 	node: '.A'},
+        ],
+        ['Signals',
+         {name: 'connected',		wave: '1.........'},
+            {name: 'enable lv',		wave: '1.0.......', 	node: '..B'},
+            {name: 'enable hv',		wave: '1.0.......', 	node: '..C'},
+        ],
+        ['Outputs',
+         	{name: 'Vin', 	wave: '1.........', 	node: '..'},
+         	{name: '3v3', 	wave: '1.......d.', 	node: '........F'},
+         	{node: '.D......E'},
+         	{name: '1v0', 	wave: '1.....d...', 	node: '......K'},
+         	{name: '1v2', 	wave: '1....d....', 	node: '.....J'},
+         	{name: '1v8', 	wave: '1...d.....', 	node: '....I'},
+         	{name: '2v5', 	wave: '1..d......', 	node: '...G'},
+         	{name: '1v35', 	wave: '1...d.....', 	node: '....H'},
+         	{name: '± 5v0', wave: '1........d', 	node: '.........L'},
+         	{name: '± HV', 	wave: '1..d......', 		node: '...M'}
+        ]
+	],
+         edge: ['A-D', 'D<->E ~ 80ms', 'F-E','C~->M','B~>G','E~->L','G~>I','G~>H','I~->J','J~->K'],
+      config: {hscale:'5',skin:'narrow'}
+}

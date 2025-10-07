@@ -1,0 +1,2 @@
+version: "0.0.1"
+description: "This component interfaces with the lsm6dsv16x sensor"

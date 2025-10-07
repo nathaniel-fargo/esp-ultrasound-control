@@ -1,0 +1,281 @@
+# Universal junk
+
+## MacOS
+.DS_Store
+.AppleDouble
+.LSOverride
+*.alias
+.DocumentRevisions-V100
+.fseventsd
+.Spotlight-V100
+.TemporaryItems
+.Trashes
+.VolumeIcon.icns
+.com.apple.timemachine.donotpresent
+.AppleDB
+.AppleDesktop
+Network Trash Folder
+Temporary Items
+.apdisk
+
+## Junk junk
+*~
+_autosave-*
+*-backups/
+*.FCBak
+*.tmp
+.vscode
+.~lock.*
+# Make sure you don't name your good files build/, or re-add them in a local .gitignore file
+build/
+
+## Private Folders
+private/
+
+# Code Editors
+*.code-workspace
+
+# Obsidian
+.obsidian/
+
+# Python
+venv/
+.venv/
+
+# C++/Executables
+
+## Prerequisites
+*.d
+
+## Compiled Object files
+*.slo
+*.lo
+*.o
+*.obj
+
+## Precompiled Headers
+*.gch
+*.pch
+
+## Compiled Dynamic libraries
+*.so
+*.dylib
+*.dll
+
+## Fortran module files
+*.mod
+*.smod
+
+## Compiled Static libraries
+*.lai
+*.la
+*.a
+
+## Executables
+*.exe
+*.out
+*.app
+.cmake/
+
+# Binary Files (selective - add specific files to track if needed)
+## Compiled archives and packages
+# world
+*.jar
+*.war
+*.ear
+*.deb
+*.rpm
+*.dmg
+*.pkg
+*.msi
+
+## Database files (usually auto-generated)
+*.sqlite
+*.sqlite3
+
+## Large media files (consider Git LFS for important ones)
+*.mp4
+*.avi
+*.mov
+
+# Vivado/FPGA generated artifacts (keep projects small and reproducible)
+**/.Xil/
+**/*.cache/
+**/*.gen/
+**/*.hw/
+**/*ip_user_files/
+**/*.runs/
+**/*.sim/
+
+
+# Typescript stuff
+node_modules/
+dist/
+bun.lock
+package-lock.json
+
+# Claude logs
+.claude/logs/
+
+##MACOS
+
+# General
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Icon must end with two \r
+Icon
+
+# Thumbnails
+._*
+
+# Files that might appear in the root of a volume
+.DocumentRevisions-V100
+.fseventsd
+.Spotlight-V100
+.TemporaryItems
+.Trashes
+.VolumeIcon.icns
+.com.apple.timemachine.donotpresent
+
+# Directories potentially created on remote AFP share
+.AppleDB
+.AppleDesktop
+Network Trash Folder
+Temporary Items
+.apdisk
+
+##VERILOG
+# gitignore template for Xilinx Vivado Design Suite
+# website: https://www.xilinx.com/support/download.html
+
+# [home]
+*.jou
+*.debug
+*.str
+*.zip
+*.tmp
+*.rst
+*.os
+*.js
+*.pb
+*.dcp
+*.hwdef
+*.vds
+*.veo
+*.wdf
+*.vdi
+*.dmp
+*.rpx
+*.rpt
+*_stub.v
+*_stub.vhdl
+*_funcsim.v
+*_funcsim.vhdl
+
+# [dir]
+*.cache
+.metadata
+*.data
+*.ipdefs
+.Xil
+*.sdk
+*.hw
+*.ip_user_files
+
+### IP synth
+*_synth_*
+**/ultrasound-core.sim/
+.jobs
+**/ultrasound-core.gen/*
+
+### project synth
+*/*.runs/synth*/*.xml
+*/*.runs/synth*/*.txt
+*/*.runs/synth*/*.sh
+*/*.runs/synth*/*.tcl
+*/*.runs/synth*/*.bat
+*/*.runs/synth*/*.xdc
+!*/*.runs/synth*/*utilization*.rpt
+
+*.runs/synth*/*.xml
+*.runs/synth*/*.txt
+*.runs/synth*/*.sh
+*.runs/synth*/*.tcl
+*.runs/synth*/*.bat
+*.runs/synth*/*.xdc
+!*.runs/synth*/*utilization*.rpt
+
+### project impl
+*/*.runs/impl*/*.xml
+*/*.runs/impl*/*.html
+*/*.runs/impl*/*.txt
+*/*.runs/impl*/*.sh
+*/*.runs/impl*/*.tcl
+*/*.runs/impl*/*.bat
+!*/*.runs/impl*/*utilization*.rpt
+
+*.runs/impl*/*.xml
+*.runs/impl*/*.html
+*.runs/impl*/*.txt
+*.runs/impl*/*.sh
+*.runs/impl*/*.tcl
+*.runs/impl*/*.bat
+!*.runs/impl*/*utilization*.rpt
+
+### block design
+*/*/bd/*/hdl
+*/*/*/bd/*/hdl
+
+*/*/bd/*/*.xdc
+*/*/*/bd/*/*.xdc
+
+*/*/bd/*/ip/*/*.xdc
+*/*/*/bd/*/ip/*/*.xdc
+
+*/*/bd/*/ip/*/*/
+*/*/*/bd/*/ip/*/*/
+
+*/*/bd/*/ip/*/*.vhd
+*/*/*/bd/*/ip/*/*.vhd
+
+*/*/bd/*/ip/*/*.xml
+*/*/*/bd/*/ip/*/*.xml
+
+*.vho
+*.html
+*/*/bd/*/ip/*/*.tcl
+*/*/*/bd/*/ip/*/*.tcl
+hw_handoff
+ipshared
+
+manifest.mf
+nbbuild.xml
+nbproject
+
+## Draw.io
+*.drawio.bkp
+
+## Platform.io
+.pioenvs
+.piolibdeps
+.clang_complete
+.gcc-flags.json
+.pio
+.vscode
+.browse.c_cpp.db*
+c_cpp_properties.json
+launch.json
+ipch
+
+# CSV
+*.csv#
+
+# Visual Studio Code
+*.code-workspace
+.VSCodeCounter/
+.vscode/settings.json
+ultrasound-control/data/B_Bus_Test.bin
+
+**/venv/
